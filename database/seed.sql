@@ -1,0 +1,25 @@
+INSERT INTO users
+(firstName,lastName,age,gender,email,phone,username,birthDate,image)
+VALUES
+(
+'Emily',
+'Johnson',
+28,
+'female',
+'emily@example.com',
+'9876543210',
+'emilys',
+'1996-05-30',
+'https://dummyimage.com/150'
+),
+(
+'Michael',
+'Brown',
+35,
+'male',
+'michael@example.com',
+'9876543211',
+'michaelb',
+'1989-03-15',
+'https://dummyimage.com/150'
+);
